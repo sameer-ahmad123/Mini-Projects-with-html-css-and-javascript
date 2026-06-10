@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 80px; /* Pushes the box a bit down from the top */
+}
+
+.todo-container {
+    background: white;
+    width: 450px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 15px;
+}
+
+#stats {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#task-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+}
+
+#category-input {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    background: white;
+}
+
+#add-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#add-btn:hover {
+    background: #2563eb;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #f8fafc;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border-left: 5px solid #3b82f6; /* Blue border for normal tasks */
+    transition: all 0.3s ease;
+}
+
+/* This class gets added by JS when the checkbox is clicked */
+li.completed {
+    opacity: 0.6;
+    border-left-color: #10b981; /* Turns green when done */
+}
+
+li.completed .task-text {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.task-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+.category-badge {
+    font-size: 11px;
+    background: #e2e8f0;
+    padding: 4px 8px;
+    border-radius: 12px;
+    color: #475569;
+    font-weight: bold;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}

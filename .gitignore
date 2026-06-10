@@ -1,0 +1,37 @@
+# =========================
+# 1. DEPENDENCIES (The Black Hole)
+# =========================
+node_modules/
+.pnp
+.pnp.js
+
+# =========================
+# 2. ENVIRONMENT VARIABLES (Security)
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# 3. PRODUCTION BUILDS (Compiled Code)
+# =========================
+dist/
+dist-ssr/
+build/
+
+# =========================
+# 4. LOGS (Junk Files)
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# 5. OS SYSTEM FILES (Clutter)
+# =========================
+.DS_Store
+Thumbs.db

@@ -1,0 +1,51 @@
+.first{
+    height: 140px;
+    width: 330px;
+    background-color: rgb(23, 17, 41);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+}
+.p1{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.p2{
+    font-size: 40px;
+    font-weight: bolder;
+}
+.p3{
+    color: gray;
+    font-size: large;
+}
+.second{
+    height: 50px;
+    width: 250px;
+    background-color: rgb(30, 218, 30);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 40px;
+    font-weight: bold;
+    font-size: large;
+    color: white;
+    border: none;
+}
+.third{
+    margin-top: 40px;
+    height: 150px;
+    width: 300px;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    border-radius: 15px;
+    color: white;
+    border: none;
+}

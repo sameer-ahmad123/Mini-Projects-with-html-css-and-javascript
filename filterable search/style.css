@@ -1,0 +1,13 @@
+#results {
+    margin-top: 20px;
+}
+
+.product-item {
+    background: white;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-left: 5px solid #4CAF50; /* Green border for available items */
+    color: #333;
+    font-weight: bold;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
